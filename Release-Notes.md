@@ -3,7 +3,8 @@ See the [pac4j release notes](http://www.pac4j.org/docs/release-notes.html) as w
 **1.1.0**:
 - Time tracking on the security filter and callback/logout controllers
 - Implement `destroySession` and `renewSession` for the `SpringWebfluxSessionStore`
-- Advanced constructor for the `SecurityFilter`
+- Advanced builder for the `SecurityFilter`
+- Use `SessionStoreFactory` capability
 
 **1.0.0**:
 
