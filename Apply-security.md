@@ -27,4 +27,13 @@ public class ApplicationConfig {
 
 ```
 
+Notice that you can also use the smart builder (which accepts almost any parameter type and number):
+
+```java
+    @Bean
+    public WebFilter securityFilter() {
+        return SecurityFilter.build(config(), "MyClient", new PathMatcher().includePath("securitypath"));
+    }
+```
+
 The default internal components of the `SecurityFilter` are: `SpringWebfluxSessionStore`, `SpringWebfluxHttpActionAdapter.INSTANCE`, `DefaultSecurityLogic.INSTANCE` and `SpringWebfluxWebContextFactory.INSTANCE`.
