@@ -1,7 +1,8 @@
 See the [pac4j release notes](http://www.pac4j.org/docs/release-notes.html) as well.
 
-**7.0.0**:
+**2.0.0**:
 - Upgrade to JDK 17 and Spring 6
+
 **1.1.0**:
 - Time tracking on the security filter and callback/logout controllers
 - Implement `destroySession` and `renewSession` for the `SpringWebfluxSessionStore`
