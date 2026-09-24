@@ -1,5 +1,8 @@
 See the [pac4j release notes](http://www.pac4j.org/docs/release-notes.html) as well.
 
+**3.0.1**:
+- Bug fixes for callbacks without a request body, session renewal and destruction, and execution of synchronous pac4j logic on worker threads.
+
 **3.0.0**:
 - Upgrade to pac4j v6
 - Implemented the `SpringWebfluxWebContext.getRequestContent()` method
