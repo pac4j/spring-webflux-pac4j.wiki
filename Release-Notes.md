@@ -1,5 +1,13 @@
 See the [pac4j release notes](http://www.pac4j.org/docs/release-notes.html) as well.
 
+**3.0.2**:
+- URL-encoded form parameters are available to pac4j alongside query parameters (form login, CSRF token, SAML POST logout...)
+- Request bodies read by the `CallbackController`, `LogoutController` and `SecurityFilter` are limited (256 KiB by default, configurable via `maxBodySize`); larger requests receive an HTTP 413 error
+- The request body remains readable by downstream WebFlux handlers
+- The server name, port and scheme are computed from the request URI to support reverse proxies (forwarded headers)
+- The `callbackLogic` and `logoutLogic` defined on the controllers are now used
+- Upgrade to pac4j v6.5.9
+
 **3.0.1**:
 - Bug fixes for callbacks without a request body, session renewal and destruction, and execution of synchronous pac4j logic on worker threads.
 

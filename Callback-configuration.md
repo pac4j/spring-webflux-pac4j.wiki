@@ -4,6 +4,8 @@ You need to define a callback endpoint using the `CallbackController` only for w
 
 While getters/setters can be used to define the options, the `pac4j.callback.*` properties can also be used. The additional `pac4j.callback.path` property (optional) allows to define the URL path of which the callback controller is triggered (`/callback` by default). This needs to match what you have registered with your identity provider.
 
+The callback request body is read before the callback logic runs: it is available via `getRequestContent()` and, for URL-encoded forms, via the request parameters (query parameters take precedence). Its size is limited to **262144 bytes (256 KiB)** by default; larger requests receive an HTTP 413 error. Use the `pac4j.callback.maxBodySize` property (in bytes) or the `setMaxBodySize(int)` method to change this limit.
+
 The `CallbackController` must be defined by class scanning:
 
 #### Spring configuration class:
